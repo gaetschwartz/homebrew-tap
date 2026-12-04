@@ -1,21 +1,21 @@
 class PurrCanary < Formula
   desc "Transcribe audio files and URLs on this computer"
   homepage "https://github.com/gaetschwartz/purr"
-  version "0.1.0-canary.370"
+  version "0.1.0-canary.371"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
 
-    url "https://github.com/gaetschwartz/purr/releases/download/canary-0.1.0-canary.370/purr-cli-macos-arm64-metal.tar.gz"
-    sha256 "85a96a1a9c6f7a22d8db9c5ea41e13315a29ab04fd5d0988a8d2b14daccf02b6"
+    url "https://github.com/gaetschwartz/purr/releases/download/canary-0.1.0-canary.371/purr-cli-macos-arm64-metal.tar.gz"
+    sha256 "0e5e8042c7745a3c932d70bddc79e531acea3c37b209db5aa8d687ffe13b7386"
   end
 
   on_linux do
     depends_on arch: :x86_64
 
-    url "https://github.com/gaetschwartz/purr/releases/download/canary-0.1.0-canary.370/purr-cli-linux-x64-vulkan.tar.gz"
-    sha256 "a608e4b9adbb85511af12562e0563450801db962305e384bd7099739be5f5a3f"
+    url "https://github.com/gaetschwartz/purr/releases/download/canary-0.1.0-canary.371/purr-cli-linux-x64-vulkan.tar.gz"
+    sha256 "6c4f61bc135cde72d0450bee16b83b346b6d60c1ea06f7dc3e6765d39f0a5f68"
   end
 
   livecheck do

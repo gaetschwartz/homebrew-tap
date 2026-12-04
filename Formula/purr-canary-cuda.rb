@@ -1,14 +1,14 @@
 class PurrCanaryCuda < Formula
   desc "Transcribe audio files and URLs on this computer (with CUDA)"
   homepage "https://github.com/gaetschwartz/purr"
-  version "0.1.0-canary.370"
+  version "0.1.0-canary.371"
   license "MIT"
 
   depends_on :linux
   depends_on arch: :x86_64
 
-  url "https://github.com/gaetschwartz/purr/releases/download/canary-0.1.0-canary.370/purr-cli-linux-x64-all.tar.gz"
-  sha256 "1da635e00fff7a4279806b3506062a3186a4d2c1820d1f7f8328822d1fd9777c"
+  url "https://github.com/gaetschwartz/purr/releases/download/canary-0.1.0-canary.371/purr-cli-linux-x64-all.tar.gz"
+  sha256 "505ca5672257faceee525cfad355d414227d37c70c91dc8179a04d30988be70e"
 
   livecheck do
     skip "Rolling canary, republished by CI on every build"

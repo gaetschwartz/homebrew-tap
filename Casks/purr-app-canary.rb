@@ -1,6 +1,6 @@
 cask "purr-app-canary" do
-  version "0.1.0-canary.370"
-  sha256 "3d0987891c53e3b4b67616bd9ca7f9dead6beb98fd4929f77876a2a0ec2fb7e9"
+  version "0.1.0-canary.371"
+  sha256 "70265e762c130b9d77a27d1f00b759f36665001046e05f3afbcd0cc3a60c1145"
 
   url "https://github.com/gaetschwartz/purr/releases/download/canary-#{version}/purr-desktop-macos-arm64-metal.dmg"
   name "Purr"
